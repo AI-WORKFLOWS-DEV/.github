@@ -29,6 +29,8 @@ Most development repositories remain private. We publish dated progress, approve
 
 These reports include AI-assisted and automated activity. They describe development progress, not independent human contributions or proof that every merged change is operationally accepted.
 
+GP’s independent engineering work also includes cross-agent memory for coding sessions. Explore [GP’s ai-memory fork](https://github.com/aiworkflowsdev/ai-memory) and the [upstream ai-memory project](https://github.com/akitaonrails/ai-memory).
+
 ## Connect
 
-[AI-WORKFLOWS.DEV](https://www.ai-workflows.dev/) · [Synedrix OS](https://synedrix.io/) · [LinkedIn](https://www.linkedin.com/company/aiworkflows-dev/) · [Synedrix OS on LinkedIn](https://www.linkedin.com/showcase/synedrix-os/)
+[AI-WORKFLOWS.DEV](https://www.ai-workflows.dev/) · [Synedrix OS](https://synedrix.io/) · [GP on LinkedIn](https://www.linkedin.com/in/giampierobonifazi/) · [Engineering practice on LinkedIn](https://www.linkedin.com/company/aiworkflows-dev/) · [Synedrix OS on LinkedIn](https://www.linkedin.com/showcase/synedrix-os/)
